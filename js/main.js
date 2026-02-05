@@ -1,1 +1,5 @@
-console.log ("Qué miras papá");
+let nombre = "Edilson"
+let saludo = "Hola " + nombre;
+
+
+console.log("Hola " + nombre);
